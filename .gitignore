@@ -1,0 +1,8 @@
+__pycache__/
+
+# Photos of objects can show the surroundings; keep them local
+pen/top.jpg
+pen/side.jpg
+*_result/
+
+*.zip
