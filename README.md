@@ -66,3 +66,7 @@ uv run a4scan.py top.jpg side1.jpg side2.jpg side3.jpg
 依序是版本、紙別、角落、工作區 mm、ArUco 字典、標記邊長，然後是各標記中心 `x/y`（mm，原點為尺規 0,0，x 向右、y 向下，I = 0, 1, 2…）。實際定位用的是周圍 24 個 ArUco 標記，它們比 QR 更耐斜拍和模糊；程式直接由標記編號辨識紙別，不需要讀 QR。
 
 改版面請改 `layout.py`，再執行 `uv run make_sheet.py`。改過後舊的列印紙就不能再用。
+
+## 授權
+
+MIT，見 [LICENSE](LICENSE)。
